@@ -1,0 +1,13 @@
+{
+  "name": "Langit — Cuaca & Kualitas Udara",
+  "short_name": "Langit",
+  "description": "Dashboard cuaca dan kualitas udara real-time.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#4fa3f7",
+  "theme_color": "#4fa3f7",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
