@@ -19,7 +19,7 @@ Tanpa framework · Tanpa build step · Tanpa API key
 
 ## 🌐 Demo
 
-**👉 [audhyno.github.io/langit](https://audhyno.github.io/langit/)**
+**👉 [langit-xi.vercel.app](https://langit-xi.vercel.app)**
 
 ## ✨ Fitur
 
@@ -95,8 +95,7 @@ Lalu buka `http://localhost:5173`.
 
 Karena ini situs statis, cukup upload foldernya:
 
-- **GitHub Pages**: Settings → Pages → Deploy from branch → `main` / root
-- **Vercel**: `npx vercel` (tanpa konfigurasi)
+- **Vercel** (dipakai repo ini): impor repo di [vercel.com/new](https://vercel.com/new), setiap push ke `main` otomatis deploy
 - **Netlify**: drag & drop folder ke [app.netlify.com/drop](https://app.netlify.com/drop)
 
 ## 🗺️ Ide pengembangan
