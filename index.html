@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Langit — Cuaca & Kualitas Udara</title>
+  <meta name="description" content="Dashboard cuaca dan kualitas udara real-time: prakiraan per jam, 7 hari, indeks UV, dan AQI untuk kota mana pun di dunia.">
+  <meta name="theme-color" content="#4fa3f7">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://api.open-meteo.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body class="is-loading">
+  <div class="sky" aria-hidden="true">
+    <div class="fx"></div>
+    <div class="grain"></div>
+  </div>
+
+  <a class="skip" href="#main" data-i18n="skip">Lewati ke konten</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="./" aria-label="Langit">
+        <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+          <defs>
+            <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#4f8dfd"/>
+              <stop offset="1" stop-color="#ffb938"/>
+            </linearGradient>
+          </defs>
+          <rect width="32" height="32" rx="9" fill="url(#brandGrad)"/>
+          <path d="M8.5 21a7.5 7.5 0 0 1 15 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M6 24.5h20" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        <span>Langit</span>
+      </a>
+
+      <form class="search" role="search" autocomplete="off">
+        <svg class="ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" data-i18n-ph="searchPh" data-i18n-label="searchPh"
+               role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list"
+               spellcheck="false" enterkeyhint="search">
+        <kbd aria-hidden="true">/</kbd>
+        <ul id="results" class="results" role="listbox" hidden></ul>
+      </form>
+
+      <div class="controls">
+        <button id="locate" class="icon-btn" type="button" data-i18n-title="locate">
+          <svg class="ui" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22"/></svg>
+        </button>
+        <button id="units" class="pill-btn" type="button" data-i18n-title="unitsBtn">°C</button>
+        <button id="lang" class="pill-btn" type="button" data-i18n-title="langBtn">ID</button>
+        <button id="theme" class="icon-btn" type="button"></button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="favs" class="wrap favs" hidden></nav>
+
+  <main id="main" class="wrap grid">
+    <section id="hero" class="card hero" aria-live="polite"></section>
+    <section id="sun" class="card sun"></section>
+    <section id="highlights" class="card highlights"></section>
+    <section id="hourly" class="card hourly"></section>
+    <section id="daily" class="card daily"></section>
+    <section id="air" class="card air"></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p><span data-i18n="dataBy">Data cuaca & kualitas udara oleh</span> <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a> (CC BY 4.0)</p>
+    <p data-i18n="madeWith">Dibuat dengan HTML, CSS & JavaScript murni.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
