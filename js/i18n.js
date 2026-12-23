@@ -86,7 +86,8 @@ export const STR = {
     geoDenied: 'Izin lokasi ditolak',
     geoFail: 'Lokasi tidak dapat ditentukan',
     dataBy: 'Data cuaca & kualitas udara oleh',
-    madeWith: 'Dibuat dengan HTML, CSS & JavaScript murni.',
+    madeBy: 'Dibuat oleh',
+    madeWith: 'dengan HTML, CSS & JavaScript murni.',
   },
 
   en: {
@@ -175,7 +176,8 @@ export const STR = {
     geoDenied: 'Location permission denied',
     geoFail: 'Could not determine your location',
     dataBy: 'Weather & air quality data by',
-    madeWith: 'Built with plain HTML, CSS & JavaScript.',
+    madeBy: 'Built by',
+    madeWith: 'with plain HTML, CSS & JavaScript.',
   },
 };
 

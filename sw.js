@@ -1,5 +1,5 @@
 // App-shell cache. Weather data itself is cached by the app in localStorage.
-const VERSION = 'langit-v1';
+const VERSION = 'langit-v2';
 const SHELL = [
   './', 'index.html', 'css/style.css',
   'js/app.js', 'js/api.js', 'js/charts.js', 'js/i18n.js', 'js/weather.js',
